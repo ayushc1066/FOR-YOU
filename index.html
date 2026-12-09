@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Surprise ♡</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: #000;
+  color: white;
+  font-family: Georgia, serif;
+}
+
+body {
+  overflow: hidden;
+}
+
+#flower {
+  width: 100%;
+  height: 100vh;
+  object-fit: contain;
+  display: block;
+}
+
+#surpriseBtn {
+  display: none;
+  position: fixed;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 14px 28px;
+  background: #f5b6cb;
+  color: #260b17;
+  border: none;
+  border-radius: 30px;
+  font-size: 17px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+#surpriseScreen {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: #000;
+  overflow-y: auto;
+  padding: 30px 22px;
+}
+
+.stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(2px 2px at 20% 30%, #fff, transparent),
+    radial-gradient(2px 2px at 70% 20%, #ffd6e7, transparent),
+    radial-gradient(2px 2px at 85% 65%, #fff, transparent),
+    radial-gradient(2px 2px at 35% 80%, #ffd6e7, transparent),
+    radial-gradient(2px 2px at 55% 50%, #fff, transparent);
+  background-size: 250px 250px;
+  animation: twinkle 3s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: .25; }
+  to { opacity: .9; }
+}
+
+#surpriseText {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+  margin: 10vh auto;
+  font-size: 16px;
+  line-height: 1.9;
+  text-align: center;
+  white-space: pre-line;
+}
+</style>
+</head>
+
+<body>
+
+<img id="flower" src="lily_bloom_slowmo.gif" alt="A blooming lily">
+
+<button id="surpriseBtn">A Lil Surprise ♡</button>
+
+<div id="surpriseScreen">
+  <div class="stars"></div>
+  <p id="surpriseText"></p>
+</div>
+
+<script>
+const btn = document.getElementById('surpriseBtn');
+const flower = document.getElementById('flower');
+const screen = document.getElementById('surpriseScreen');
+const text = document.getElementById('surpriseText');
+
+text.textContent = `ARYAAAAAAAAAAAAAAAAAAAAAAAAAAAA 😭😭😭 AWWWWWWWWWW MY BABYYYYYYYY, MY CUTUUUUUU, MY PRETTIEST LITTLE GIRLLLLL!!! I LOVE YOUUUUUU SOOOOO MUCHHHH, LIKE AAAAAA I DON'T EVEN KNOW HOW TO EXPLAIN ITTTT. YOU'RE SO SO SO PRECIOUS TO MEEEE, I JUST WANNA KEEP REMINDING YOU HOW MUCH YOU'RE ADORED AND HOW SPECIAL YOU ARE TO MEEEE. MY LITTLE HAPPINESS, MY FAVOURITE NOTIFICATION, MY SWEETEST HONYPIEEEE, MY PRINCESSSSS!! 🥺💗 I HOPE YOU NEVER RUN OUT OF REASONS TO FEEL LOVED, BECAUSE YOU DESERVE SO MUCH OF ITTTT. I LOVE YOUR RANDOMNESS, YOUR LITTLE EXPRESSIONS, YOUR SILLY SIDE, YOUR VOICE, YOUR SMILE, ALL THOSE TINY THINGS THAT MAKE YOU MY ARYAAAA. AAAAAAA I JUST LOVE YOU LOVE YOU LOVE YOUUUUUU. MWAHHHH MWAHHHH MWAHHHH 💋💋💋 COME HEREEEE MY BABYYYY, YOU'RE GETTING A MILLION VIRTUAL KISSESSSS. 😭🎀💗`;
+
+setTimeout(() => {
+  btn.style.display = 'block';
+}, 10000);
+
+btn.addEventListener('click', () => {
+  flower.style.display = 'none';
+  btn.style.display = 'none';
+  screen.style.display = 'block';
+});
+</script>
+
+</body>
+</html>
